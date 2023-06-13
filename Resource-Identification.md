@@ -20,3 +20,11 @@ In the context of FAIR data, resources on the web must have **unique**, **persis
 A **PURL**, or persistent URL, serves as a permanent address for accessing web resources. To grasp the concept of PURLs, it's essential to first understand the concept of URL indirection (also known as URL redirect or URL forwarding). This practice involves providing a stable and fixed web address/URL that is configured to point to different content, which might undergo periodic modifications.
 
 When a user accesses a PURL, they are automatically redirected to the current location of the resource. This means that when an author decides to relocate a page, they can easily update the PURL to direct it to the new location.
+
+The practice of indirection proves beneficial as it ensures a consistent URL address for resources that are prone to change, such as due to version updates or ownership changes.
+
+A concrete example of this practice can be observed in the utilization of purl.org URLs for identifying OBO Foundry resources. For instance, the URL "http://purl.obolibrary.org/obo/stato.owl" redirects to the latest release of the file, which can be found at "https://raw.githubusercontent.com/ISA-tools/stato/dev/releases/latest_release/stato.owl".
+
+PURLs sharing a common prefix are organized into **domains**, each managed by a single maintainer. The maintainer has the authority to add new PURLs to the domain and make modifications to existing PURLs within that domain.
+
+According to FAIR Principle A1, it is essential for (meta)data to be retrievable using its identifier. When the identifier itself is not a resolvable URL, **Identifier Resolution Services** are required. These services possess the capability to map an Internationalized Resource Identifier (IRI) to a specific location where the corresponding data can be accessed.
