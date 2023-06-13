@@ -10,3 +10,5 @@ In the context of FAIR data, resources on the web must have **unique**, **persis
 * **an authority**: [www.example.com](http://www.example.com/)
 * **optionally a path**: /dataset-name/
 * **a local identifier** (such as database accession number, such as P12133 from uniprot) or a globally unique identifier (such as a UUID or hash code).
+
+##  Identifier Resolution - Enabling persistence through indirection
