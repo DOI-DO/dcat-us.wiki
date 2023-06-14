@@ -39,5 +39,5 @@ The PURL system is a service of the Internet Archive, which provides an interfac
 * [w3ids](https://w3id.org/)
 
 
-* [doi.org] (https://doi.org/)
+* [doi.org](https://doi.org/)
 
