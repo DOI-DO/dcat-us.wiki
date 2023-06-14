@@ -38,6 +38,13 @@ The PURL system is a service of the Internet Archive, which provides an interfac
 
 * [w3ids](https://w3id.org/)
 
+Permanent Identifiers for the Web. Secure, permanent URLs for your Web application that will stand the test of time.
+
+* authority registration service
+* resolution service
+* redirection service:
+
+Send a request to add a redirect to the [public-perma-id@w3.org](mailto:public-perma-id%40w3.org) mailing list. Make sure to include the URL that you want on [w3id.org](http://w3id.org/), the URL that you want to redirect to, and the HTTP code that you want to use when redirecting. An administrator will then create the redirect for you.
 
 * [doi.org](https://doi.org/)
 
