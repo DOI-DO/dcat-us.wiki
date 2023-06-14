@@ -28,3 +28,16 @@ A concrete example of this practice can be observed in the utilization of purl.o
 PURLs sharing a common prefix are organized into **domains**, each managed by a single maintainer. The maintainer has the authority to add new PURLs to the domain and make modifications to existing PURLs within that domain.
 
 According to FAIR Principle A1, it is essential for (meta)data to be retrievable using its identifier. When the identifier itself is not a resolvable URL, **Identifier Resolution Services** are required. These services possess the capability to map an Internationalized Resource Identifier (IRI) to a specific location where the corresponding data can be accessed.
+
+
+## Identifier Resolution services
+
+* [purl.org](https://archive.org/services/purl/)
+
+The PURL system is a service of the Internet Archive, which provides an interface to administer domain. For more information about the service, visit https://archive.org/services/purl/help
+
+* [w3ids](https://w3id.org/)
+
+
+* [doi.org] (https://doi.org/)
+
