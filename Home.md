@@ -4,5 +4,6 @@ The development of a DCAT-US profile addresses a crucial need within the United 
 
 This wiki gathers information and discussions about the DCAT-US profile. 
 
+## Topics
 
-[[Resource Identification]]
+* [[Resource Identification]]
