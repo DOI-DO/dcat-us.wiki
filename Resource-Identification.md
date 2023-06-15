@@ -48,6 +48,7 @@ Send a request to add a redirect to the [public-perma-id@w3.org](mailto:public-p
 
 ### [doi.org](https://doi.org/)
 
+DOI.org is a digital identifier system that assigns unique and persistent identifiers to digital objects. These identifiers can be used to cite, share, and track digital objects across different platforms and systems. DOI.org identifiers can be used in DCAT to uniquely identify datasets and data services. This can help to improve the discoverability and interoperability of datasets and data services.
 
 ### [orcid.org](https://orcid.org)
 
