@@ -38,11 +38,7 @@ The PURL system is a service of the Internet Archive, which provides an interfac
 
 ### [w3ids](https://w3id.org/)
 
-Permanent Identifiers for the Web. Secure, permanent URLs for your Web application that will stand the test of time.
-
-* authority registration service
-* resolution service
-* redirection service:
+W3IDs.org provides persistent identifiers for Linked Data resources. These identifiers can be used in DCAT to uniquely identify datasets and data services. This can help to improve the discoverability and interoperability of datasets and data services. W3IDs.org is an important part of the Linked Data ecosystem and plays a key role in making data more discoverable and interoperable.
 
 Send a request to add a redirect to the [public-perma-id@w3.org](mailto:public-perma-id%40w3.org) mailing list. Make sure to include the URL that you want on [w3id.org](http://w3id.org/), the URL that you want to redirect to, and the HTTP code that you want to use when redirecting. An administrator will then create the redirect for you.
 
