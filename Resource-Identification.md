@@ -55,6 +55,6 @@ ORCID (Open Researcher and Contributor ID) is a global, non-profit organization 
 ArXiv identifiers are globally unique identifiers (GUIDs) assigned to scholarly articles submitted to the arXiv preprint server. These identifiers can be used in DCAT (Data Catalog Vocabulary) to uniquely identify authors and their publications. This can help to improve the discoverability and interoperability of research data.
 
 
-### [Identifiers.org](https://identifiers.org]
+### [Identifiers.org](https://identifiers.org)
 
 The Identifiers.org Resolution Service provides consistent access to life science data using Compact Identifiers. Compact Identifiers consist of an assigned unique prefix and a local provider designated accession number (prefix:accession). The resolving location of Compact Identifiers is determined using information that is stored in the Identifiers.org [Registry](https://registry.identifiers.org/).
