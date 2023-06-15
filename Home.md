@@ -26,7 +26,7 @@ These limitations indicate that while existing standards have made significant s
 
 The following links provide more context around DCAT-US and the challenges that it attempts to address:
 
-* TODO
+* [Unraveling the DCAT Standard and the Benefits of a DCAT-US Profile](https://medium.com/@stephanef/unraveling-the-dcat-standard-and-the-benefits-of-a-dcat-us-profile-c2c5b6cfbd44)
 
 <a name="purpose" />
 
