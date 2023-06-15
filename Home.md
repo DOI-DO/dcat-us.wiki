@@ -3,6 +3,7 @@
 1. <a href="#problem">What Problem Does DCAT-US Solve?</a>
 1. <a href="#principles">What Design Principles Underlie DCAT-US?</a>
 1. <a href="#how">How Does DCAT-US Accomplish Its Goals?</a>
+1. <a href="#discussion">Discussion and Topics</a>
 
 <a name = "what" />
 
@@ -54,6 +55,12 @@ This project constitutes collaborative work in an open, consensus-based process.
 <a name="how" />
 
 ## How Does DCAT-US Accomplish Its Goals?
+
+TO-DO
+
+<a name="discussion" />
+
+## Discussion and Topics
 
 * [[Resource Identification]]
 
