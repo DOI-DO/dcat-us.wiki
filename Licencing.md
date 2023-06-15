@@ -1,0 +1,1 @@
+Without a license, the author of the code retains all rights to the software. This means that no one else can use, copy, distribute, or modify the software without the author's permission. A license grants permission to use the software, and without a license, the software is effectively unusable by the research community.
