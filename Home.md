@@ -45,8 +45,6 @@ The development of a DCAT-US profile could present multiple benefits, including:
 
 ## What Problem Does DCAT-US Solve?
 
-The development of a DCAT-US profile addresses a crucial need within the United States for a tailored and specialized approach to data management and sharing. While the DCAT standard provides a solid foundation for describing digital asset metadata, the diverse landscape of data communities, including statistical and geospatial sectors, necessitates a more customized solution. The DCAT-US profile ensures that the specific requirements of government agencies are adequately met, taking into account their unique needs and considerations. By aligning the standard with the intricacies of the US data ecosystem, the DCAT-US profile enhances interoperability, streamlines data sharing processes, and promotes collaboration. It empowers government agencies to effectively describe and publish datasets, facilitating greater discoverability and accessibility for users. Ultimately, the DCAT-US profile facilitates efficient and seamless data exchange, enabling data-driven decision-making and innovation across the nation.
-
 The ongoing efforts concerning [DCAT-US 3.0](https://github.com/DOI-DO/dcat-us) involve not only updating POD 1.1 (also referred to as DCAT-US 1.1, which builds upon DCAT 1), aligning with the latest version of DCAT, namely DCAT 3, but also aiming to incorporate alignment with the [FAIR principles](https://www.go-fair.org/fair-principles/). This comprehensive update seeks to ensure compatibility and synchronization between DCAT-US and DCAT 3, enabling improved data interoperability and harmonization within the United States. Additionally, the integration of FAIR principles into DCAT-US 3.0 underscores the commitment to making data findable, accessible, interoperable, and reusable. By aligning with FAIR, the objective is to enhance data openness and usability, promoting wider data sharing, reuse, and integration in accordance with the evolving data landscape.
 
 <a name="principles" />
@@ -56,7 +54,7 @@ This project constitutes collaborative work in an open, consensus-based process.
 
 ## How Does DCAT-US Accomplish Its Goals?
 
-TO-DO
+The development of a DCAT-US profile addresses a crucial need within the United States for a tailored and specialized approach to data management and sharing. While the DCAT standard provides a solid foundation for describing digital asset metadata, the diverse landscape of data communities, including statistical and geospatial sectors, necessitates a more customized solution. The DCAT-US profile ensures that the specific requirements of government agencies are adequately met, taking into account their unique needs and considerations. By aligning the standard with the intricacies of the US data ecosystem, the DCAT-US profile enhances interoperability, streamlines data sharing processes, and promotes collaboration. It empowers government agencies to effectively describe and publish datasets, facilitating greater discoverability and accessibility for users. Ultimately, the DCAT-US profile facilitates efficient and seamless data exchange, enabling data-driven decision-making and innovation across the nation.
 
 <a name="discussion" />
 
