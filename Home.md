@@ -1,9 +1,25 @@
+1. <a href="#contribute">How to Contribute</a>
 1. <a href="#what">What Is DCAT-US?</a>
 1. <a href="#purpose">What Is DCAT-US For?</a>
 1. <a href="#problem">What Problem Does DCAT-US Solve?</a>
-1. <a href="#principles">What Design Principles Underlie DCAT-US?</a>
 1. <a href="#how">How Does DCAT-US Accomplish Its Goals?</a>
 1. <a href="#discussion">Discussion and Topics</a>
+
+<a name="contribute" />
+
+## [How to Contribute](https://github.com/DOI-DO/dcat-us#how-to-contribute)
+
+This project relies on collaborative work in an open, consensus-based process. Federal employees and members of the public are encouraged to improve the project by contributing and participating in various ways. Your participation and input are needed! 
+
+### Submitting your Requirements
+
+Please contribute your requirements for the emerging DCAT-US metadata profile. Here’s how: 
+
+1. Submit your requirements on the project [GitHub here](https://github.com/DOI-DO/dcat-us/issues/new/choose), or
+
+2. Or complete the [Requirements Template document](https://github.com/DOI-DO/dcat-us/files/11479875/DCAT-US-3-Requirements-Template.docx) and email to: dcat-us@doi.gov 
+
+The requirements collection process is scheduled to be open for 30 days (ending June 30, 2023). The process is summarized on this GitHub's [README](https://github.com/DOI-DO/dcat-us#submitting-your-requirements). 
 
 <a name = "what" />
 
@@ -45,12 +61,6 @@ The development of a DCAT-US profile could present multiple benefits, including:
 ## What Problem Does DCAT-US Solve?
 
 The ongoing efforts concerning [DCAT-US 3.0](https://github.com/DOI-DO/dcat-us) involve not only updating POD 1.1 (also referred to as DCAT-US 1.1, which builds upon DCAT 1), aligning with the latest version of DCAT, namely DCAT 3, but also aiming to incorporate alignment with the [FAIR principles](https://www.go-fair.org/fair-principles/). This comprehensive update seeks to ensure compatibility and synchronization between DCAT-US and DCAT 3, enabling improved data interoperability and harmonization within the United States. Additionally, integrating FAIR principles into DCAT-US 3.0 underscores the commitment to making data findable, accessible, interoperable, and reusable. By aligning with FAIR, this project's objective is to enhance data openness and usability, promoting wider data sharing, reuse, and integration in accordance with the evolving data landscape.
-
-<a name="principles" />
-
-## What Design Principles Underlie DCAT-US?
-
-This project relies on collaborative work in an open, consensus-based process. Federal employees and members of the public are encouraged to improve the project by contributing and participating in various ways. Your participation and input are needed! 
 
 <a name="how" />
 
