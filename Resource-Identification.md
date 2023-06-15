@@ -48,3 +48,7 @@ Send a request to add a redirect to the [public-perma-id@w3.org](mailto:public-p
 
 ### [doi.org](https://doi.org/)
 
+
+### [orcid.org](https://orcid.org)
+
+ORCID (Open Researcher and Contributor ID) is a global, non-profit organization that provides a unique and persistent identifier for researchers. ORCID IDs are used to link researchers to their professional activities, such as publications, grants, and affiliations. This helps to ensure that researchers are properly credited for their work and that their work is more easily discoverable. ORCID is a valuable tool for researchers, and it is becoming increasingly important as the research landscape becomes more complex.
