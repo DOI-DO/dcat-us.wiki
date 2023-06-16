@@ -11,7 +11,7 @@ The [Federal Chief Data Officer Council (CDOC)](https://www.cdo.gov/index.html) 
 
 <a name="contribute" />
 
-## [How to Contribute](https://github.com/DOI-DO/dcat-us#how-to-contribute)
+## How to Contribute
 
 This project relies on collaborative work in an open, consensus-based process. Federal employees and members of the public are encouraged to contribute to the success of the project by sharing their requirements, reporting issues with metadata schema, and tracking progress as the project progresses. Your participation and input are needed! 
 
