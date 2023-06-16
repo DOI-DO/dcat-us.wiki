@@ -1,3 +1,5 @@
+# Welcome to the CDOC FAIRness Project
+
 The [Federal Chief Data Officer Council (CDOC)](https://www.cdo.gov/index.html) FAIRness Project is designed to advance efforts toward improving and enhancing data users' (both internal and external to the federal government) ability to find and assess the utility of federal data essential to implementing the new data-sharing authorities under Title III of the Evidence Act.
 
 1. <a href="#contribute">How to Contribute</a>
