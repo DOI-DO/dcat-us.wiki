@@ -19,7 +19,7 @@ This project relies on collaborative work in an open, consensus-based process. F
 
 Please contribute your requirements for the emerging DCAT-US metadata profile. Here’s how: 
 
-1. Submit your requirements on the project [GitHub here](https://github.com/DOI-DO/dcat-us/issues/new/choose) (choose “Requirements Request”) or
+1. Submit your requirements on the project [GitHub here](https://github.com/DOI-DO/dcat-us/issues/new/choose) ( GitHub account required) or
 
 2. Or complete the [Requirements Template document](https://github.com/DOI-DO/dcat-us/files/11479875/DCAT-US-3-Requirements-Template.docx) and email it to: dcat-us@doi.gov 
 
