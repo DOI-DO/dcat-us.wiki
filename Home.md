@@ -1,4 +1,4 @@
-# Welcome to the CDOC/FCSM FAIRness Project
+# Welcome to the CDOC/FCSM _FAIRness_ Project
 
 The [Federal Chief Data Officer Council (CDOC)](https://www.cdo.gov/index.html) in partnership with the Federal Committee on Statistical Methodology (FCSM) is leading a project to build trust and FAIRness into the Process for Finding and Using Government Data. The outcome will be an updated federal metadata standard for agencies’ data inventories. 
 
@@ -41,7 +41,7 @@ The DCAT-US Schema 1.1 is U.S. Government’s standardized metadata specificatio
 
 ### Associated Policies & Authorities
 
-DCAT-US is the metadata standard associated with the requirements for enterprise data inventories in the OMB M-13-13 open data policy and the Foundations for Evidence Based Policymaking Act Title II, OPEN Government Data Act (Evidence Act). The Evidence Act applies to all agencies. These federal policies do not apply to state and local governments which may have their own policies. However, state and local governments are welcome voluntarily to contribute their metadata to Data.gov. To do so, they must publish their metadata using the DCAT-US standard while omitting any federal-specific metadata elements as noted in the documentation. 
+DCAT-US is the metadata standard associated with the requirements for enterprise data inventories in the OMB M-13-13 open data policy and the [Foundations for Evidence-Based Policymaking Act](https://www.congress.gov/bill/115th-congress/house-bill/4174/text) Title II, [OPEN Government Data Act (Evidence Act)](https://www.congress.gov/bill/115th-congress/house-bill/4174/text). The Evidence Act applies to all agencies. These federal policies do not apply to state and local governments which may have their own policies. However, state and local governments are welcome voluntarily to contribute their metadata to Data.gov. To do so, they must publish their metadata using the DCAT-US standard while omitting any federal-specific metadata elements as noted in the documentation. 
 
 This wiki gathers information and discussion about the DCAT-US profile. 
 
