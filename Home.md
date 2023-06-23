@@ -85,6 +85,7 @@ The development of a DCAT-US profile addresses a crucial need within the United 
 ## Discussion and Topics
 
 * [[Resource Identification]]
+* [[Spatial Metadata]]
 * [[Licensing]]
 
 
