@@ -22,6 +22,19 @@ The introduction of the *dcat-us:GeographicBoundingBox* property in DCAT-US prof
 
 * *Standardization and Metadata Exchange*: The use of the *dcat-us:GeographicBoundingBox* property promotes standardization and consistency in metadata exchange. Data publishers can provide a concise and well-defined spatial description of their resources using a common reference system, facilitating the sharing and discovery of geospatial datasets across different platforms and domains. Standardized metadata enhances data discoverability and usability, supporting the reuse of geospatial data in diverse applications and contexts.
 
+=== Spatial Coverage
+
+In DCAT 3, the use of the *dct:spatial* property is intended to provide information about the spatial coverage or location of a resource. This property allows for the description of the spatial aspect of a dataset, dataset distribution, or data service in a standardized manner.
+
+The *dct:spatial* property can be used to represent spatial coverage using various spatial reference systems, such as coordinates, polygons, or place names. This flexibility allows data publishers to express the spatial extent of their resources in a way that is most appropriate for the given context.
+
+For example, the *dct:spatial* property can be used to indicate the geographic bounding box that represents the extent of a dataset. This can be expressed using minimum and maximum latitude and longitude values, providing a rectangular approximation of the resource's coverage area. Alternatively, a more precise polygon can be used to describe complex or irregularly shaped spatial extents.
+
+By including the *dct:spatial* property in DCAT 3, datasets can provide explicit information about their spatial coverage. This enables data consumers and applications to understand the geographic scope of a resource and determine its relevance for their specific use cases. It supports efficient searching, discovery, and integration of geospatial datasets across different platforms and systems.
+
+Furthermore, the use of standardized properties like dct:spatial enhances interoperability and data exchange among different data catalogs and applications. By conforming to the DCAT 3 specification, data publishers ensure that spatial information is consistently represented and interpreted, facilitating seamless data integration and interoperability within the geospatial community.
+
+
 ===  Spatial Resolution
 
 Spatial resolution is a characteristic of geospatial datasets that describes the level of detail or granularity in the spatial representation. In DCAT 3.0, the *dcat:spatialResolutionInMeters* property is used to specify the spatial resolution of a resource, measured in meters. This property helps users understand the level of detail provided by the dataset and assess its suitability for their specific needs. Applications benefit from this property in various ways. For instance, in remote sensing and satellite imagery, users can determine if the dataset captures the required level of detail for their analysis. In cartography and mapping, spatial resolution influences the clarity and accuracy of displayed features. Environmental modeling relies on appropriate resolution for accurate simulations, and emergency management requires datasets that support informed decision-making. The *dcat:spatialResolutionInMeters* property supports data integration, ensuring compatibility between datasets with different resolutions. Overall, this property enhances the usability and effectiveness of geospatial datasets across diverse domains.
