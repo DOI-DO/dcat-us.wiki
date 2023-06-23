@@ -8,12 +8,44 @@ The Data Catalog Vocabulary (DCAT) specification provides a standardized way to 
 
 === Geographic Bounding Box
 
-A bounding box represents the minimum and maximum coordinates that enclose a specific geographic area. In DCAT-US, the *dcat-us:geographicBoundingBox* property and the class *dcat-us:GeographicBoundingBox* are introduced and utilized to define the spatial extent of a resource. This class consists of four numerical properties: the west (*dcat-us:westBoundLongitude*) and east longitude (*dcat-us:eastBoundLongitude*), followed by the north (*dcat-us:northBoundLatitude*) and south latitude (*dcat-us:southBoundLatitude*), which are based on the WGS84 coordinate system. By specifying a bounding box, datasets can be associated with a particular geographic region. If the west bound longitude is greater than the east bound longitude, then the box spans the anti-meridian (see <<Geographic Bounding Box crossing antimeridian>>).
+A bounding box represents the minimum and maximum coordinates that enclose a specific geographic area. In DCAT-US, the *dcat-us:geographicBoundingBox* property and the class *dcat-us:GeographicBoundingBox* are introduced and utilized to define the spatial extent of a resource. This class consists of four numerical properties: the west (*dcat-us:westBoundLongitude*) and east longitude (*dcat-us:eastBoundLongitude*), followed by the north (*dcat-us:northBoundLatitude*) and south latitude (*dcat-us:southBoundLatitude*), which are based on the WGS84 coordinate system. 
+
+[source,turtle]
+----
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcat-us: <http://TBD/dcat-us#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix locn: <http://www.w3.org/ns/locn#> .
+@prefix gsp: <http://www.opengis.net/ont/geosparql#> .
+
+<https://example.com/dataset1>
+  a dcat:Dataset ;
+  dcat-us:geographicBoundingBox [
+      dcat-us:westBoundingLongitude 22.3;
+      dcat-us:eastBoundingLongitude 10.3;
+      dcat-us:northBoundingLatitude 50.2;
+      dcat-us:southBoundingLatitude 20.2;
+  ]
+.
+----
+
+By specifying a bounding box, datasets can be associated with a particular geographic region. If the west bound longitude is greater than the east bound longitude, then the box spans the anti-meridian (see <<Geographic Bounding Box crossing antimeridian>>).
 
 .Geographic Bounding Box crossing antimeridian
 image::./images/AntimeridianCrossing.png[Antimeridian bounding box,50%, "margin-top: 1em; margin-bottom: 1em;"]
 
-
+[source,turtle]
+----
+<https://example.com/dataset1>
+  a dcat:Dataset ;
+  dcat-us:geographicBoundingBox [
+      dcat-us:westBoundingLongitude 176
+      dcat-us:eastBoundingLongitude -65;
+      dcat-us:northBoundingLatitude 49;
+      dcat-us:southBoundingLatitude 11;
+  ]
+.
+----
 Defining a common reference system is of utmost importance when searching for geospatial data. Geospatial datasets are typically represented using different coordinate systems, projections, and datums, which can lead to challenges in interoperability and data integration. A common reference system ensures that data from diverse sources can be accurately aligned and combined, enabling effective analysis, visualization, and decision-making.
 
 The introduction of the *dcat-us:geographicBoundingBox* property in DCAT-US profile addresses this challenge by providing a standardized way to express the spatial extent of a resource. Unlike using a Polygon, which requires explicit geometric coordinates, the *dcat-us:GeographicBoundingBox* offers a simpler and more interoperable approach. Here are a few reasons why the *dcat-us:GeographicBoundingBox* is advantageous:
