@@ -86,6 +86,7 @@ The development of a DCAT-US profile addresses a crucial need within the United 
 
 * [[Resource Identification]]
 * [[Spatial Metadata]]
+* [[FAIR Vocabularies]]
 * [[Licensing]]
 
 
