@@ -79,7 +79,8 @@ Furthermore, the use of standardized properties like dct:spatial enhances intero
           7.24  53.504 , 3.053 53.504 ,
           3.053 47.975
         ))"""^^gsp:wktLiteral
-  ], <http://publications.europa.eu/resource/authority/country/CHE> .
+  ], 
+  <http://someauthority.gov/resource/authority/country/CHE> .
 ----
 
 ===  Spatial Resolution
