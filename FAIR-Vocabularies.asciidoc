@@ -34,5 +34,27 @@ image::./images/FairVocabularies.PNG[FAIR Vocabulary Rules]
 
 == Ten simple rules for making a vocabulary FAIR.
 
+The Ten Simple Rules describe how to convert a legacy vocabulary into a form that is understandable and linkable on the Web. This makes it possible to integrate the vocabulary with other FAIR vocabularies and to use it for automated reasoning and logic operations.
+
+The rules are based on the FAIR principles, which are Findable, Accessible, Interoperable, and Reusable. The rules cover the following topics:
+
+* Identifying the content custodian of the legacy vocabulary
+* Verifying that the legacy vocabulary license allows repurposing
+* Checking the completeness and consistency of the terms and definitions in the legacy vocabulary
+* Assigning unique and persistent identifiers to the vocabulary and its terms
+* Creating machine-readable representations of the vocabulary terms
+* Adding vocabulary metadata
+* Registering the vocabulary
+* Making the vocabulary accessible for humans and machines
+* Implementing a process for maintaining the FAIR vocabulary
+
+The rules are designed to be simple and easy to follow. They can be used by anyone who wants to convert a legacy vocabulary into a FAIR vocabulary.
+
+Here are some additional details about the rules:
+
+The rules refer explicitly to the main FAIR principles, while others are basic vocabulary prerequisites.
+The resulting representation may not be axiomatized enough to support automated reasoning and logic operations, but publication in a form that allows specific web references is a significant improvement over the legacy forms.
+The scenario described in the rules is narrow, but common. It is likely that many legacy vocabularies can be converted using these rules.
+
 .Alignment of the Ten Simple Rules with some other best practices
 image::./images/10Rules.PNG[10Rules]
