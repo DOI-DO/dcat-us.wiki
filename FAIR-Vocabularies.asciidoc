@@ -26,3 +26,8 @@ The following principles can guide the creation of FAIR Vocabularies within the 
 * *Accessibility*: FAIR Vocabularies should be made available online in a transparent and open manner. They should be accompanied by clear and comprehensive documentation, including definitions, usage guidelines, and examples. Additionally, the vocabularies should be accessible without restrictions, allowing users to freely access and download them.
 
 * *Interoperability*: FAIR Vocabularies should follow community-accepted standards and best practices. This includes using standardized formats, such as RDF (Resource Description Framework), SKOS (Simple Knowledge Organization System), or OWL (Web Ontology Language), to represent and structure the vocabulary. By adhering to these standards, FAIR Vocabularies can be easily integrated into existing data infrastructures and linked to other vocabularies or datasets.
+
+
+== Ten simple rules for making a vocabulary FAIR.
+
+image::./images/VocabularyFAIR.png(FAIR Vocabulary Rules)
