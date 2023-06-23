@@ -28,7 +28,11 @@ The following principles can guide the creation of FAIR Vocabularies within the 
 * *Interoperability*: FAIR Vocabularies should follow community-accepted standards and best practices. This includes using standardized formats, such as RDF (Resource Description Framework), SKOS (Simple Knowledge Organization System), or OWL (Web Ontology Language), to represent and structure the vocabulary. By adhering to these standards, FAIR Vocabularies can be easily integrated into existing data infrastructures and linked to other vocabularies or datasets.
 
 
-== Ten simple rules for making a vocabulary FAIR.
 
 .Summary of FAIR principles applied to a vocabulary
 image::./images/FairVocabularies.PNG[FAIR Vocabulary Rules]
+
+== Ten simple rules for making a vocabulary FAIR.
+
+.Alignment of the Ten Simple Rules with some other best practices
+image::./images/10Rules.PNG[10Rules]
