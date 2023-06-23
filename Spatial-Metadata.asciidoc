@@ -2,7 +2,7 @@
 
 The Data Catalog Vocabulary (DCAT) is a widely used specification for describing datasets in a machine-readable format. It provides a standardized way to represent metadata about datasets, including information about their spatial properties. In the context of DCAT-US, which is a profile tailored specifically for the United States, several spatial properties are relevant for describing resources. This wiki page aims to provide an overview of these spatial properties and their usage within the DCAT-US framework.
 
-=== Bounding Box
+=== Geographic Bounding Box
 
 A bounding box represents the minimum and maximum coordinates that enclose a specific geographic area. In DCAT-US, the *dcat:geographicBoundingBox* property is utilized to define the spatial extent of a resource. This property consists of four numerical values: the west and east longitude, followed by the north and south latitude. By specifying a bounding box, datasets can be associated with a particular geographic region. If the west bound longitude is greater than the east bound longitude, then the box spans the anti-meridian.
 
