@@ -11,7 +11,7 @@ The Data Catalog Vocabulary (DCAT) specification provides a standardized way to 
 A bounding box represents the minimum and maximum coordinates that enclose a specific geographic area. In DCAT-US, the *dcat-us:geographicBoundingBox* property and the class *dcat-us:GeographicBoundingBox* are introduced and utilized to define the spatial extent of a resource. This class consists of four numerical properties: the west (*dcat-us:westBoundLongitude*) and east longitude (*dcat-us:eastBoundLongitude*), followed by the north (*dcat-us:northBoundLatitude*) and south latitude (*dcat-us:southBoundLatitude*), which are based on the WGS84 coordinate system. By specifying a bounding box, datasets can be associated with a particular geographic region. If the west bound longitude is greater than the east bound longitude, then the box spans the anti-meridian.
 
 
-![Antimeridian](./images/AntimeridianCrossing.png)
+image::./images/AntimeridianCrossing.png[Geographic Bounding Box crossing antimeridian]
 
 
 Defining a common reference system is of utmost importance when searching for geospatial data. Geospatial datasets are typically represented using different coordinate systems, projections, and datums, which can lead to challenges in interoperability and data integration. A common reference system ensures that data from diverse sources can be accurately aligned and combined, enabling effective analysis, visualization, and decision-making.
