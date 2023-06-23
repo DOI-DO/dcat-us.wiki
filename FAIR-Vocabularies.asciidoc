@@ -31,4 +31,4 @@ The following principles can guide the creation of FAIR Vocabularies within the 
 == Ten simple rules for making a vocabulary FAIR.
 
 .Summary of FAIR principles applied to a vocabulary
-image::./images/VocabularyFAIR.png[FAIR Vocabulary Rules]
+image::./images/FairVocabularies.PNG[FAIR Vocabulary Rules]
