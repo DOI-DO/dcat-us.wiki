@@ -58,3 +58,10 @@ The scenario described in the rules is narrow, but common. It is likely that man
 
 .Alignment of the Ten Simple Rules with some other best practices
 image::./images/10Rules.PNG[10Rules]
+
+
+== References
+
+* https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1009041&type=printable[Ten simple rules for making a vocabulary FAIR]
+* https://fairvocabularies.github.io/examples/[FAIR Vocabularies Examples]
+* https://fairvocabularies.github.io/[FAIR Vocabularies Guidance]
