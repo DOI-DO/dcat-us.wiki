@@ -26,6 +26,12 @@ The introduction of the *dcat-us:GeographicBoundingBox* property in DCAT-US prof
 
 * *Standardization and Metadata Exchange*: The use of the *dcat-us:GeographicBoundingBox* property promotes standardization and consistency in metadata exchange. Data publishers can provide a concise and well-defined spatial description of their resources using a common reference system, facilitating the sharing and discovery of geospatial datasets across different platforms and domains. Standardized metadata enhances data discoverability and usability, supporting the reuse of geospatial data in diverse applications and contexts.
 
+
+By utilizing multiple geographic bounding boxes, geospatial search results within the United States can be significantly enhanced in terms of relevance. The use of multiple bounding boxes allows for a more precise definition of the spatial extent of search criteria, ensuring that the retrieved results align closely with the desired geographic areas of interest. This level of specificity helps filter out irrelevant data points that fall outside the defined bounding boxes, resulting in more targeted and pertinent search outcomes. For instance, when searching for national parks within the United States, using multiple bounding boxes for each park ensures that the search results only include relevant parks within their respective geographic boundaries. Similarly, when searching for metropolitan statistical areas, employing multiple bounding boxes for each area helps retrieve data specific to each metropolitan region, ensuring more accurate and focused results. Furthermore, non-contiguous states like Alaska and Hawaii require separate bounding boxes to accurately capture their unique spatial coverage. The inclusion of multiple bounding boxes in geospatial searches improves the accuracy and relevance of the retrieved datasets, facilitating more effective decision-making and analysis in various applications and domains.
+
+
+
+
 === Spatial Coverage
 
 In DCAT 3, the use of the *dct:spatial* property is intended to provide information about the spatial coverage or location of a resource. This property allows for the description of the spatial aspect of a dataset, dataset distribution, or data service in a standardized manner.
