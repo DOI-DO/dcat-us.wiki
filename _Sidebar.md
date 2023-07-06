@@ -7,3 +7,4 @@
 * [[Spatial Metadata]]
 * [[FAIR Vocabularies]]
 * [[Licensing]]
+* [[Resources and Topics]]
