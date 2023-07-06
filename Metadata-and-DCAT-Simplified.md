@@ -1,9 +1,7 @@
-# [Metadata and DCAT Simplified](https://chat.openai.com/share/a2df1586-5fd4-4e0f-a043-6981c3760839)
-
-## Prompt
+## [Prompt](https://chat.openai.com/share/a2df1586-5fd4-4e0f-a043-6981c3760839)
 _Explain DCAT standards like I was 5 years old:_ 
 
-## Response
+## [Response](https://chat.openai.com/share/a2df1586-5fd4-4e0f-a043-6981c3760839)
 
 _Okay, let's pretend you have a bunch of toys, like cars, dolls, and Legos. Now, you want to tell your friend what toys you have without them actually seeing them. What would you do?_
 
