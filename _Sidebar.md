@@ -7,4 +7,4 @@
 * [[Spatial Metadata]]
 * [[FAIR Vocabularies]]
 * [[Licensing]]
-* [[Resources and Topics]]
+* [Other Resources, Discussions, Topics](https://github.com/DOI-DO/dcat-us/wiki#discussion-and-topics)
