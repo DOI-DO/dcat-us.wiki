@@ -27,7 +27,7 @@ The dct:contributor property is used to identify the entities or persons who hav
 
 The dct:publisher property is used to specify the entity or organization responsible for publishing and making the resource available. It represents the entity or organization that publishes the catalog containing the dataset. The value of this property should be a foaf:Agent instance defined with a URI if possible to avoid duplication of foaf:Agent with similar names. In general, the range should refer to org:Organization (subclass of foaf:Agent).
 
-===prov:wasAttributedTo
+=== prov:wasAttributedTo
 
 The property prov:wasAttributedTo describe the ascribing of a resource to an agent when its role is not known. The value of this property should be a foaf:Agent instance defined with a URI if possible to avoid duplication of foaf:Agent with similar names.
 
