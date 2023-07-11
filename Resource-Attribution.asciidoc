@@ -74,3 +74,4 @@ These attribution properties defined in DCAT enhance the overall metadata of a d
 * https://www.dublincore.org/specifications/dublin-core/dcmi-terms/[Dublin Core Terms]
 * https://schema.datacite.org/meta/kernel-4.4/[DataCite]
 * https://www.w3.org/TR/prov-o/[Prov-O: The PROV Ontology]
+* http://xmlns.com/foaf/spec/[FOAF]
