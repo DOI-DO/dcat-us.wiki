@@ -12,32 +12,50 @@ Attribution serves multiple purposes, including:
 
 * Legal Compliance: Attribution can be necessary to comply with legal requirements, copyright laws, and licensing agreements. It ensures that intellectual property rights are respected and protected.
 
+== Attribution Properties
 In the context of the DCAT (Data Catalog Vocabulary) standard, several attribution properties are defined to capture and represent the attribution information related to datasets and data catalogs. These properties include:
 
-== dct:creator
+=== dct:creator
 
 The dct:creator property is used to specify the entity or person responsible of producing the resource. It can be a single creator or a group of creators. The value of this property should be a foaf:Agent instance defined with a URI if possible to avoid duplication of foaf:Agent with similar names.
 
-== dct:contributor
+=== dct:contributor
 
 The dct:contributor property is used to identify the entities or persons who have contributed to the resource. It is similar to dct:creator but focuses on contributors rather than primary creators. The value of this property should be a foaf:Agent instance defined with a URI if possible to avoid duplication of foaf:Agent with similar names.
 
-== dcat:publisher
+=== dct:publisher
 
-The dcat:publisher property is used to specify the entity or organization responsible for publishing and making the resource available. It represents the entity or organization that publishes the catalog containing the dataset. The value of this property should be a foaf:Agent instance defined with a URI if possible to avoid duplication of foaf:Agent with similar names. In general, the range should refer to org:Organization (subclass of foaf:Agent).
+The dct:publisher property is used to specify the entity or organization responsible for publishing and making the resource available. It represents the entity or organization that publishes the catalog containing the dataset. The value of this property should be a foaf:Agent instance defined with a URI if possible to avoid duplication of foaf:Agent with similar names. In general, the range should refer to org:Organization (subclass of foaf:Agent).
 
-== prov:wasAttributedTo
+===prov:wasAttributedTo
 
 The property prov:wasAttributedTo describe the ascribing of a resource to an agent when its role is not known. The value of this property should be a foaf:Agent instance defined with a URI if possible to avoid duplication of foaf:Agent with similar names.
 
-== prov:qualifiedAttribution
+=== prov:qualifiedAttribution
 
-The prov:qualifiedAttribution is used to link to an Agent where the nature of the relationship is known but does not match one of the standard attribution property roles (dct:creator, dct:contributor or dcat:publisher). The range of prov:qualifiedAttribution is prov:Attribution. Use dcat:hadRole on the prov:Attribution to capture the responsibility of the Agent with respect to the Resource
+The prov:qualifiedAttribution is used to link to an Agent where the nature of the relationship is known but does not match one of the standard attribution property roles (dct:creator, dct:contributor or dcat:publisher). The range of prov:qualifiedAttribution is prov:Attribution. Use dcat:hadRole on the prov:Attribution to capture the responsibility of the Agent with respect to the Resource.
 
-== dcat:contactPoint
+The prov:qualifiedAttribution property is used to provide more detailed and structured information about the attribution of a resource. It allows for specifying additional attributes, such as the role or position of the attributed entity, the date of attribution, or other relevant details.
+
+=== dcat:contactPoint
 
 The dcat:contactPoint property is used to provide contact information for a resource. It can include information such as an email address or a URI to a contact resource. This property is useful for users who may have questions or need assistance regarding the resource.
 
+
+These attribution properties defined in DCAT enhance the overall metadata of a dataset and help users understand and interact with the data effectively. By utilizing these properties, data catalog publishers can provide valuable information about the resource's creators, contributors, publishers, contact points, and more detailed attribution details using prov:qualifiedAttribution.
+
+== Attribution-related Classes
+
+=== foaf:Agent
+
+
+=== org:Organization
+
+
+=== prov:Attribution
+
+
+=== prov:Role
 
 
 == References
