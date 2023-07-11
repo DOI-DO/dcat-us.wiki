@@ -50,9 +50,6 @@ The dcat:contactPoint property is used to provide contact information for a reso
 
 These attribution properties defined in DCAT enhance the overall metadata of a dataset and help users understand and interact with the data effectively. By utilizing these properties, data catalog publishers can provide valuable information about the resource's creators, contributors, publishers, contact points, and more detailed attribution details using prov:qualifiedAttribution.
 
-=== dcat:hadRole
-
-
 
 == Attribution-related Classes
 
@@ -68,6 +65,8 @@ These attribution properties defined in DCAT enhance the overall metadata of a d
 
 
 === prov:Role
+
+=== vcard:VCard
 
 
 == References
