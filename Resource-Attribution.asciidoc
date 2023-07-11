@@ -37,3 +37,11 @@ The prov:qualifiedAttribution is used to link to an Agent where the nature of th
 == dcat:contactPoint
 
 The dcat:contactPoint property is used to provide contact information for a resource. It can include information such as an email address or a URI to a contact resource. This property is useful for users who may have questions or need assistance regarding the resource.
+
+
+
+== References
+
+* https://www.dublincore.org/specifications/dublin-core/dcmi-terms/[Dublin Core Terms]
+* https://schema.datacite.org/meta/kernel-4.4/[DataCite]
+* https://www.w3.org/TR/prov-o/[Prov-O: The PROV Ontology]
