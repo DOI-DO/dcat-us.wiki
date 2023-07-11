@@ -25,7 +25,11 @@ The dct:contributor property is used to identify the entities or persons who hav
 
 === dct:publisher
 
-The dct:publisher property is used to specify the entity or organization responsible for publishing and making the resource available. It represents the entity or organization that publishes the catalog containing the dataset. The value of this property should be a foaf:Agent instance defined with a URI if possible to avoid duplication of foaf:Agent with similar names. In general, the range should refer to org:Organization (subclass of foaf:Agent).
+The dct:publisher property is used to specify the person or organization responsible for publishing and making the resource available. It represents the entity or organization that publishes the catalog containing the dataset. It is strongly recommended that he value of this property should be a foaf:Agent instance defined with a URI if possible to avoid duplication of foaf:Agent with similar names. In general, the range should refer to org:Organization (subclass of foaf:Agent).
+
+=== dct:rightsHolder
+
+The dct:rightsHolder property is used to specify the person or organization owning or managing rights over the resource. It is strongly recommended that he value of this property should be a foaf:Agent instance defined with a URI if possible to avoid duplication of foaf:Agent with similar names.
 
 === prov:wasAttributedTo
 
@@ -44,9 +48,15 @@ The dcat:contactPoint property is used to provide contact information for a reso
 
 These attribution properties defined in DCAT enhance the overall metadata of a dataset and help users understand and interact with the data effectively. By utilizing these properties, data catalog publishers can provide valuable information about the resource's creators, contributors, publishers, contact points, and more detailed attribution details using prov:qualifiedAttribution.
 
+=== dcat:hadRole
+
+
+
 == Attribution-related Classes
 
 === foaf:Agent
+
+=== foaf:Person
 
 
 === org:Organization
