@@ -5,6 +5,7 @@
 * [What is DCAT-US](https://github.com/DOI-DO/dcat-us/wiki#what-is-dcat-us)
 * Design Issues
     * [[Resource Identification]]
+    * [[Resource Attribution]]
     * [[Spatial Metadata]]
     * [[FAIR Vocabularies]]
     * [[Licensing]]
