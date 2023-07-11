@@ -69,6 +69,59 @@ These attribution properties defined in DCAT enhance the overall metadata of a d
 === vcard:Kind
 
 
+== Mapping from ISO 19115
+
+
+[cols="2,3,1", options="header"]
+|===
+| ISO-19115 | Description | Proposed RDF mapping
+
+| Resource provider
+| Party that supplies the resource.
+| N/A
+
+| Custodian
+| Party that accepts accountability and responsibility for the data and ensures appropriate care and maintenance of the resource.
+| N/A
+
+| Owner
+| Party that owns the resource.
+| dct:rightsHolder
+
+| User
+| Party who uses the resource.
+| N/A
+
+| Distributor
+| Party who distributes the resource
+| N/A
+
+| Originator
+| Party who created the resource.
+| N/A
+
+| Point of contact
+| Party who can be contacted for acquiring knowledge about or acquisition of the resource.
+| dcat:contactPoint
+
+| Principal investigator
+| Key party responsible for gathering information and conducting research
+| N/A
+
+| Processor
+| Party who has processed the data in a manner such that the resource has been modified.
+| N/A
+
+| Publisher
+| Party who published the resource
+| dct:publisher
+
+| Author
+| Party who authored the resource.
+| dct:creator
+|===
+
+
 == References
 
 * https://www.dublincore.org/specifications/dublin-core/dcmi-terms/[Dublin Core Terms]
