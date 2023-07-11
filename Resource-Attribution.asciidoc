@@ -31,6 +31,8 @@ The dct:publisher property is used to specify the person or organization respons
 
 The dct:rightsHolder property is used to specify the person or organization owning or managing rights over the resource. It is strongly recommended that he value of this property should be a foaf:Agent instance defined with a URI if possible to avoid duplication of foaf:Agent with similar names.
 
+NOTE: This property is also used in GeoDCAT-AP
+
 === prov:wasAttributedTo
 
 The property prov:wasAttributedTo describe the ascribing of a resource to an agent when its role is not known. The value of this property should be a foaf:Agent instance defined with a URI if possible to avoid duplication of foaf:Agent with similar names.
