@@ -2,7 +2,7 @@
 
 The [Federal Chief Data Officer Council (CDOC)](https://www.cdo.gov/index.html) in partnership with the Federal Committee on Statistical Methodology (FCSM) is leading a project to build trust and FAIRness into the Process for Finding and Using Government Data. The outcome will be an updated federal metadata standard for agencies’ data inventories. 
 
-1. <a href="#overview">Project Overview</a>
+1. [Project Overview](https://github.com/DOI-DO/dcat-us/wiki/Project-Overview)
 1. <a href="#contribute">How to Contribute</a>
 1. [What is DCAT-US?](https://github.com/DOI-DO/dcat-us/wiki/What-is-DCAT%E2%80%90US%3F)
 1. <a href="#purpose">What Purpose does DCAT-US Serve?</a>
