@@ -1,7 +1,3 @@
-<a name = "what" />
-
-## What is DCAT-US
-
 The DCAT-US Schema 1.1 is U.S. Government’s standardized metadata specification for describing data assets. It was formerly known as the Project Open Data Metadata Schema. The international [W3C DCAT specification](https://www.w3.org/TR/vocab-dcat-3/) provides the basis of the standard, and agencies use the schema to compile their dataset listings for inclusion on Data.gov. The [OPEN Government Data Act](https://www.congress.gov/bill/115th-congress/house-bill/1770) and the [Open Data Policy](https://digital.gov/resources/open-data-policy-m-13-13/#:~:text=Making%20information%20resources%20accessible%2C%20discoverable,contribute%20significantly%20to%20job%20creation.) require federal agencies to publish an enterprise data inventory using the standard DCAT-US metadata schema. This version of DCAT-US v3.0 attempts to address the limitations and shortcomings of the existing DCAT-US Schema 1.1. The proposed “v3.0” schema intends to address the current shortcomings and new requirements for findable, accessible, interoperable, and reusable (FAIR) digital data assets. 
 
 ### Associated Policies & Authorities
