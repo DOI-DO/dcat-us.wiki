@@ -3,7 +3,7 @@
 * [How to Contribute](https://github.com/DOI-DO/dcat-us/wiki#contribute)
 * [[Metadata and DCAT Simplified]]
 * [[FAIR Principles]]
-* [What is DCAT-US](https://github.com/DOI-DO/dcat-us/wiki#what-is-dcat-us)
+* [What is DCAT-US](https://github.com/DOI-DO/dcat-us/wiki/What-is-DCAT%E2%80%90US%3F)
 * Design Issues
     * [[Resource Identification]]
     * [[Resource Attribution]]
