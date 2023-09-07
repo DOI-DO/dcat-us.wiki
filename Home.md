@@ -4,7 +4,7 @@ The [Federal Chief Data Officer Council (CDOC)](https://www.cdo.gov/index.html) 
 
 1. <a href="#overview">Project Overview</a>
 1. <a href="#contribute">How to Contribute</a>
-1. <a href="#what">What is DCAT-US?</a>
+1. [What is DCAT-US?](https://github.com/DOI-DO/dcat-us/wiki/What-is-DCAT%E2%80%90US%3F)
 1. <a href="#purpose">What Purpose does DCAT-US Serve?</a>
 1. <a href="#problem">What Problem Does DCAT-US Solve?</a>
 1. <a href="#how">How Does DCAT-US Accomplish Its Goals?</a>
