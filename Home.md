@@ -16,7 +16,7 @@ The [Federal Chief Data Officer Council (CDOC)](https://www.cdo.gov/index.html) 
 
 This project relies on collaborative work in an open, consensus-based process. Federal employees and members of the public are encouraged to contribute to the success of the project by sharing their requirements, reporting issues with metadata schema, and tracking progress as the project progresses. Your participation and input are needed! 
 
-### Submitting your Requirements
+### Submitting your Comments
 
 Please contribute your requirements for the emerging DCAT-US metadata profile. Here’s how: 
 
