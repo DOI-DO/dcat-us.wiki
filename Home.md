@@ -16,11 +16,11 @@ The [Federal Chief Data Officer Council (CDOC)](https://www.cdo.gov/index.html) 
 
 This project relies on collaborative work in an open, consensus-based process. Federal employees and members of the public are encouraged to contribute to the success of the project by sharing their requirements, reporting issues with metadata schema, and tracking progress as the project progresses. Your participation and input are needed! 
 
-### Submitting your Comments
+### Submitting your Comments and Issues
 
-Please contribute your requirements for the emerging DCAT-US metadata profile. Here’s how: 
+Please contribute your comments and issues for the emerging DCAT-US metadata profile. Here’s how: 
 
-1. Submit your requirements on the project [GitHub here](https://github.com/DOI-DO/dcat-us/issues/new/choose) (GitHub account required), or
+1. Submit your comment and/or issue on the project [GitHub here](https://github.com/DOI-DO/dcat-us/issues/new/choose) (GitHub account required), or
 
 2. Complete the [Requirements Template document](https://github.com/DOI-DO/dcat-us/files/11479875/DCAT-US-3-Requirements-Template.docx) and email it to: dcat-us@doi.gov 
 
