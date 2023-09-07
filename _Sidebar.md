@@ -1,5 +1,5 @@
 * [Home](https://github.com/DOI-DO/dcat-us/wiki)
-* [Project Overview](https://github.com/DOI-DO/dcat-us/wiki#contribute)
+* [Project Overview](https://github.com/DOI-DO/dcat-us/wiki/Project-Overview)
 * [How to Contribute](https://github.com/DOI-DO/dcat-us/wiki#contribute)
 * [[Metadata and DCAT Simplified]]
 * [[FAIR Principles]]
