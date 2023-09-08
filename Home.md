@@ -27,7 +27,7 @@ The comment review period is scheduled to be open for approximately 60 days (end
 
 * Submit your comment(s) and issue(s) via [GitHub](https://github.com/DOI-DO/dcat-us/issues/new/choose) or the Comment Review Matrix Document.
 
-* Based on the submitted comments/issues, the schema development team reviews and analyzes the comments for the development of the initial draft schema for the DCAT-US v3.0 application profile. 
+* Based on the submitted comments/issues, the schema development team reviews and analyzes the comments to correct and refine the initial draft schema for the DCAT-US v3.0 application profile. 
 
 * The final version of the draft schema, specification, and crosswalk will be posted to the GitHub project in December 2023.  
 
