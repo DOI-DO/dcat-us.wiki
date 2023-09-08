@@ -17,17 +17,19 @@ This project relies on collaborative work in an open, consensus-based process. F
 
 Please contribute your comments and issues for the emerging DCAT-US metadata profile. Here’s how: 
 
-1. Submit your comment and/or issue on the project [GitHub here](https://github.com/DOI-DO/dcat-us/issues/new/choose) (GitHub account required), or
+1. Submit your comment and/or issue on the project [GitHub here](https://github.com/DOI-DO/dcat-us/issues/new/choose) (GitHub account required),
+
+OR
 
 2. Complete the [Requirements Template document](https://github.com/DOI-DO/dcat-us/files/11479875/DCAT-US-3-Requirements-Template.docx) and email it to: dcat-us@doi.gov 
 
-The requirements collection process is scheduled to be open for 30 days (ending June 30, 2023). The process is summarized here:
+The requirements collection process is scheduled to be open for approximately 60 days (ending November 17th, 2023). The process is summarized here:
 
 * Submit your requirement(s) via [GitHub](https://github.com/DOI-DO/dcat-us/issues/new/choose) or the [Requirements Template document](https://github.com/DOI-DO/dcat-us/files/11479875/DCAT-US-3-Requirements-Template.docx).
 
 * Based on the submitted requirements, the schema development team reviews and analyzes the requirements to develop an initial draft schema for the DCAT-US v3.0 application profile. 
 
-* An initial draft schema, specification, and crosswalk is targeted for posting to the GitHub project for review on July 24, 2023.  
+* An initial draft schema, specification, and crosswalk is targeted for posting to the GitHub project for review in December 2023.  
 
 For more information about the FAIRness project, the schema development process, and the governance of the application profile, please visit the project site on [GitHub here](https://github.com/DOI-DO/dcat-us/wiki/). 
 
