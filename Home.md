@@ -21,11 +21,11 @@ Please contribute your comments and issues for the emerging DCAT-US metadata pro
 
 OR
 
-2. Complete the Comment Review Matrix Document and email it to: dcat-us@doi.gov 
+2. Complete the [Comment Review Matrix Document](https://github.com/DOI-DO/dcat-us/files/12580549/FAIRness.Project.-.DCAT-US-3-AP.-.Comment.Review.Matrix.xlsx) and email it to: dcat-us@doi.gov 
 
 The comment review period is scheduled to be open for approximately 60 days (ending November 17th, 2023). The process is summarized here:
 
-* Submit your comment(s) and issue(s) via [GitHub](https://github.com/DOI-DO/dcat-us/issues/new/choose) or the Comment Review Matrix Document.
+* Submit your comment(s) and issue(s) via [GitHub](https://github.com/DOI-DO/dcat-us/issues/new/choose) or the [Comment Review Matrix Document](https://github.com/DOI-DO/dcat-us/files/12580549/FAIRness.Project.-.DCAT-US-3-AP.-.Comment.Review.Matrix.xlsx).
 
 * Based on the submitted comments/issues, the schema development team reviews and analyzes the comments to correct and refine the initial draft schema for the DCAT-US v3.0 application profile. 
 
