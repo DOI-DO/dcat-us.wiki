@@ -1,16 +1,16 @@
 ## Introduction
 
-The FAIRness Project is designed to advance efforts toward improving and enhancing data users' (both internal and external to the federal government) ability to find and assess the utility of federal data essential to implementing the new data-sharing authorities under Title III of the Evidence Act. The FAIRness Project's scope focuses on development and delivery of three products: 
+The FAIRness Project is designed to advance efforts toward improving and enhancing data users' (both internal and external to the federal government) ability to find and assess the utility of federal data essential to implementing the new data-sharing authorities under Title III of the [Evidence Act](https://www.congress.gov/bill/115th-congress/house-bill/4174/text). The FAIRness Project's scope focuses on development and delivery of three products: 
 
 1. A proposed governance model for updating and maintaining the federal metadata schema profiles in accordance with data inventory and data cataloging standards.  
 
-2. An updated DCAT-US Schema v1.1 (Project Open Data Metadata Schema) to a United States profile of the W3C DCAT version 3 standard, aligning the schema with international standards, metadata for geospatial data and statistical data catalogs, and improving adoption by software vendors and open-source technologies.  
+2. An updated DCAT-US Schema v1.1 (Project Open Data Metadata Schema) to a United States profile of the [W3C DCAT version 3 standard](https://www.w3.org/TR/vocab-dcat-3/), aligning the schema with international standards, metadata for geospatial data and statistical data catalogs, and improving adoption by software vendors and open-source technologies.  
 
 3. A strategic two-year sequencing plan to improve and integrate government-wide metadata cataloging to facilitate data users' ability to easily find, access, assess for fitness-for-use, and use federal data.  
 
 ### Background
 
-In alignment with the **Building Trust and FAIRness into the Process for Finding and Using Government Data Project (FAIRness Project)**, this project was built as a planned update to the existing Project Open Data (DCAT-US 1.1) metadata standard. Data inventories are essential to implementing the new data-sharing authorities under Title III of the Evidence Act.    
+In alignment with the **Building Trust and FAIRness into the Process for Finding and Using Government Data Project (FAIRness Project)**, this project was built as a planned update to the existing Project Open Data (DCAT-US 1.1) metadata standard. Data inventories are essential to implementing the new data-sharing authorities under Title III of the [Evidence Act](https://www.congress.gov/bill/115th-congress/house-bill/4174/text).    
 
 ### Problem
 
