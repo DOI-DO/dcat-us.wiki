@@ -62,4 +62,5 @@ For more information about the FAIRness project, the schema development process,
 * [[FAIR Vocabularies]]
 * [[Licensing]]
 
+[DCAT-US 3 PPT Quick Slides - 20231011.pdf](https://github.com/DOI-DO/dcat-us/files/13181285/DCAT-US.3.PPT.Quick.Slides.-.20231011.pdf)
 
