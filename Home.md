@@ -21,7 +21,7 @@ Please review the [DCAT-US v3.0 Schema](https://doi-do.github.io/dcat-us/) and t
 1. [Project Overview](https://github.com/DOI-DO/dcat-us/wiki/Project-Overview)
 1. <a href="#contribute">How to Contribute</a>
 1. [What is DCAT-US?](https://github.com/DOI-DO/dcat-us/files/13181273/DCAT-US.3.PPT.Quick.Slides.-.20231011.pdf)
-1. [Quick Guide](https://imagemattersllcbloomington.sharepoint.com/:p:/r/sites/FAIRness/_layouts/15/Doc.aspx?sourcedoc=%7BD4C703CE-56D2-450C-B782-875A693139CD%7D&file=DCAT-US%203%20PPT%20Quick%20Slides%20-%2020231011.pptx&action=edit&mobileredirect=true)
+1. [DCAT-US Quick Guide](https://github.com/DOI-DO/dcat-us/files/13181285/DCAT-US.3.PPT.Quick.Slides.-.20231011.pdf)
 1. <a href="#discussion">Discussion and Topics</a>
 
 <a name="contribute" />
@@ -62,5 +62,4 @@ For more information about the FAIRness project, the schema development process,
 * [[FAIR Vocabularies]]
 * [[Licensing]]
 
-[DCAT-US 3 PPT Quick Slides - 20231011.pdf](https://github.com/DOI-DO/dcat-us/files/13181285/DCAT-US.3.PPT.Quick.Slides.-.20231011.pdf)
 
